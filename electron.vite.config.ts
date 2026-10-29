@@ -1,0 +1,27 @@
+import { resolve } from 'path'
+import { defineConfig } from 'electron-vite'
+import react from '@vitejs/plugin-react'
+
+// Alias partagés par les trois processus (principal, preload, interface)
+const shared = {
+  '@core': resolve('src/core'),
+  '@shared': resolve('src/shared')
+}
+
+export default defineConfig({
+  main: {
+    resolve: { alias: shared }
+  },
+  preload: {
+    resolve: { alias: shared }
+  },
+  renderer: {
+    resolve: {
+      alias: {
+        '@renderer': resolve('src/renderer/src'),
+        ...shared
+      }
+    },
+    plugins: [react()]
+  }
+})

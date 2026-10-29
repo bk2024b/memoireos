@@ -1,0 +1,128 @@
+.slab {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: #f6f4ef;
+  color: #1f2a37;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+}
+.slab-bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 280px 8px 12px;
+  background: #fff;
+  border-bottom: 1px solid #e3dfd6;
+}
+.slab-bar button,
+.slab-bar select,
+.slab-panel button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d9d4c8;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+}
+.slab-bar button:disabled {
+  opacity: 0.4;
+}
+.slab-bar input {
+  flex: 1;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d1ccbf;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.slab-primary {
+  background: #0f766e !important;
+  color: #fff;
+  border-color: #0f766e !important;
+}
+.slab-main {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+.slab-holder {
+  flex: 1;
+  background: #fff;
+}
+.slab-panel {
+  width: 360px;
+  box-sizing: border-box;
+  padding: 14px;
+  overflow: auto;
+  background: #fbfaf7;
+  border-left: 1px solid #e3dfd6;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.slab-panel h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.slab-panel label {
+  display: block;
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.slab-panel input[type='text'],
+.slab-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #d1ccbf;
+  border-radius: 8px;
+  font: inherit;
+}
+.slab-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+.b-detected {
+  color: #166534;
+  background: #dcfce7;
+}
+.b-inferred {
+  color: #92400e;
+  background: #fef3c7;
+}
+.b-missing {
+  color: #991b1b;
+  background: #fee2e2;
+}
+.b-edited {
+  color: #1e3a8a;
+  background: #dbeafe;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e3dfd6;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.muted {
+  color: #4b5563;
+  font-size: 12px;
+  margin: 0;
+}
+.mono {
+  font-family: ui-monospace, monospace;
+  font-size: 11px;
+  word-break: break-all;
+}

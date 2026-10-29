@@ -1,0 +1,115 @@
+.acct {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  font-size: 14px;
+  color: #374151;
+}
+.acct button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d9d4c8;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.acct-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+.acct-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(31, 42, 55, 0.45);
+}
+.acct-dialog {
+  width: 400px;
+  max-width: calc(100vw - 32px);
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  font-family: system-ui, sans-serif;
+  color: #1f2a37;
+}
+.acct-dialog h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+.acct-dialog p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #4b5563;
+}
+.acct-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.acct-tabs button {
+  flex: 1;
+}
+.acct-tabs button.on {
+  background: #e3f1ee;
+  color: #0f766e;
+  border-color: #0f766e;
+}
+.acct-dialog label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.acct-dialog input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d1ccbf;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.acct-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+.acct-actions button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid #d9d4c8;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.acct-actions button.primary {
+  background: #0f766e;
+  color: #fff;
+  border-color: #0f766e;
+  font-weight: 600;
+}
+.acct-msg {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.acct-msg.err {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.acct-msg.ok {
+  background: #dcfce7;
+  color: #166534;
+}

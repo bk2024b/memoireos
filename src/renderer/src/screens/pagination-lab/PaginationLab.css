@@ -1,0 +1,159 @@
+.lab {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  background: #e5e1d8;
+  color: #1f2a37;
+  font-family: system-ui, sans-serif;
+}
+.lab-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #d9d4c8;
+  font-size: 14px;
+}
+.lab-bar button,
+.lab-bar select {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d9d4c8;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+}
+.lab-warn {
+  color: #92400e;
+  font-weight: 600;
+}
+.pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 0 48px;
+}
+.page {
+  position: relative;
+  flex: none;
+  background: #fff;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.15),
+    0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.page-cap {
+  margin-bottom: 18px;
+  font-size: 12px;
+  color: #4b5563;
+}
+.content {
+  position: absolute;
+}
+.guides .content {
+  outline: 1px dashed #0f766e;
+}
+.slice {
+  position: absolute;
+  left: 0;
+  overflow: hidden;
+}
+.hf {
+  position: absolute;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  color: #374151;
+}
+.hf-head {
+  text-align: center;
+  border-bottom: 1px solid #9ca3af;
+  padding-bottom: 4px;
+}
+.hf-foot {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #9ca3af;
+  padding-top: 4px;
+}
+.measure {
+  position: absolute;
+  left: -99999px;
+  top: 0;
+  visibility: hidden;
+}
+.doc {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+}
+.doc p.p {
+  margin: 0;
+  text-align: justify;
+}
+.doc h1.h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 32px;
+}
+.doc h2.h2 {
+  margin: 0;
+  font-size: 19px;
+  line-height: 28px;
+}
+.doc .figbox {
+  height: 180px;
+  border: 1px dashed #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #4b5563;
+}
+.doc .figcap {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 24px;
+}
+.doc .tcap {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: bold;
+}
+.doc table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+}
+.doc th,
+.doc td {
+  box-sizing: border-box;
+  padding: 0 8px;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 1px solid #9ca3af;
+}
+.doc th {
+  height: 32px;
+  background: #f3f4f6;
+  border-top: 1px solid #9ca3af;
+}
+.doc td {
+  height: 28px;
+}
+.cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+}
